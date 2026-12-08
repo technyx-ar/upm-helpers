@@ -17,7 +17,7 @@ namespace Technyx.Sdk.Devices
         private const double FirstRetrySeconds = 15;
         private const double JitterShare = 0.2;
 
-        private static readonly Random Random = new Random();
+        private static readonly System.Random Random = new System.Random();
 
         private readonly DeviceService _devices;
         private readonly AuthService _auth;
